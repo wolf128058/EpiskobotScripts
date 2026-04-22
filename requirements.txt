@@ -1,6 +1,6 @@
 urllib3>=1.25.8
 requests>=2.22.0
-pywikibot>=4.1.1
+pywikibot>=11.2.0
 lxml>=4.5.0
 progressbar33==2.4
 SPARQLWrapper>=1.8.5
